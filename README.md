@@ -32,7 +32,7 @@ None of them includes the game or its files.
 | ✅ Works | App for a server on the computer: Xiaomi Mi 9T Pro (Android 11) and LDPlayer 9 ([settings that worked](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/status.md#ldplayer-settings-that-worked)) |
 | 🟡 Not tried | Other phones and emulators. |
 | ❌ Does not work | iPhone |
-| ❌ Not included | The game. You need your own copy of the Android app and [its game files](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/game-files.md) |
+| ❌ Not included | The game. You need your own copy of the Android app and [its game files](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/game-files.md). [Where can I get them?](docs/get-the-game-files.md) |
 
 ## Play without a computer
 

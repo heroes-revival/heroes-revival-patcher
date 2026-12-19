@@ -7,8 +7,8 @@ From nothing to the first battle, without a computer on afterwards. The computer
 - a computer with 64-bit Windows, macOS or Linux, about 8 GB of memory and 4 GB of free disk space;
 - a phone with Android 8 or newer (64-bit) or Android 7 or newer (32-bit), with about 2 GB free. No phone? See
   [Playing on the computer](#playing-on-the-computer);
-- your `heroes-game-files.zip`. **This project does not include it and cannot tell you where to get it**:
-  [what it holds](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/game-files.md).
+- your `heroes-game-files.zip`. **This project does not include it**:
+  [where can I get it?](get-the-game-files.md) and [what it holds](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/game-files.md).
 
 ## 1. Download the patcher
 
