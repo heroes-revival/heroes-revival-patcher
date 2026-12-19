@@ -19,7 +19,7 @@ A small tool that turns **your own copy** of the game into an app that works aga
 | **heroes-revival-patcher** (this one) | **Start here to play.** Turns your copy of the game into an app that works again | Players |
 | [heroes-revival-server](https://github.com/heroes-revival/heroes-revival-server) | Plays the part of the old servers. Already inside the apps the patcher makes; run it on a computer to change settings, use the trainer or develop | Curious players, developers |
 | [heroes-revival-app64](https://github.com/heroes-revival/heroes-revival-app64) | The translator that lets the 32-bit game run on 64-bit phones. Already inside the patcher | Developers |
-| [dh-preservation-notes](https://github.com/heroes-revival/dh-preservation-notes) | Research notes: how the original game and its servers worked | Researchers, developers |
+| [Documentation index](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/README.md) | How the game, its server and their requests work | Curious players, developers |
 
 None of them includes the game or its files.
 
