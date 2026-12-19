@@ -1,0 +1,24 @@
+# Game content: never commit any of it.
+*.apk
+*.ipa
+*.so
+*.dat
+*.zip
+/game-files/
+/output/
+
+# Signing keys belong to each player.
+*.keystore
+*.jks
+*.p12
+*.pem
+key/
+
+# Build output.
+/patch
+/patch.exe
+/dist/
+
+# Built by the 64-bit app project.
+/parts/
+/output/

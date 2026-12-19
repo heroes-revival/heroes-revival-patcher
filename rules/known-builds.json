@@ -1,0 +1,40 @@
+{
+  "builds": [
+    {
+      "name": "Android 1.0.52",
+      "sha256": "6dd99a232b407058e7ef154dec439c3d89634457bc631d2bc7b01f51026232d3",
+      "size": 85082123,
+      "server_address_sha256": "2a2b91d9165c40ec8ef7345996d66f8494647c821dd614ba2979472286479013",
+      "server_address_length": 28,
+      "stand_in_library": "libNwIAP.so",
+      "moved_library": "libNwIAQ.so",
+      "max_screen_ratio": 3,
+      "text_file": "assets/texts_EN.bin",
+      "texts": {
+        "Loading... %d%%": "Downloading game files...",
+        "CONNECT": ""
+      },
+      "clear_picture_areas": {
+        "assets/01.png": [[189, 523, 72, 60], [585, 731, 52, 60], [301, 659, 9, 60]],
+        "assets/03.png": [[248, 542, 24, 77]]
+      },
+      "scenes": [
+        "assets/pro_0010.zip",
+        "assets/pro_0011.zip",
+        "assets/pro_0013.zip",
+        "assets/pro_0014.zip",
+        "assets/pro_0015.zip",
+        "assets/pro_0016.zip",
+        "assets/pro_0019.zip",
+        "assets/pro_0020.zip",
+        "assets/pro_0025.zip",
+        "assets/pro_0030.zip",
+        "assets/pro_0037.zip",
+        "assets/pro_0042.zip",
+        "assets/pro_0051.zip",
+        "assets/pro_0062.zip",
+        "assets/pro_0068.zip"
+      ]
+    }
+  ]
+}
