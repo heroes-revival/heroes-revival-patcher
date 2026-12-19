@@ -131,6 +131,6 @@ It replaces the progress on the phone, once. Do not share the app made this way:
 
 ## Something went wrong?
 
-Open an issue in the [patcher](https://github.com/heroes-revival/heroes-revival-patcher/issues) (making or installing the app) or in the [server](https://github.com/heroes-revival/heroes-revival-server/issues)
-(something in the game), with the phone's model, its Android version, which app you used, what you did and what
-you saw. **Never attach the app, the game files or the key.**
+Look for the message in the tables above and in the [patcher's README](../README.md). With the server on a computer, the end
+of `save/server.log` says what happened. There is no support for this project; the
+[list of what works](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/status.md) shows what was tried and on which devices.

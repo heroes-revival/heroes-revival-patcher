@@ -9,8 +9,8 @@ A small tool that turns **your own copy** of the game into an app that works aga
 
 > **First time here?** Follow the **[step by step guide](docs/player-guide.md)**, from the download to the first battle.
 >
-> **Looking for maintainers.** Issues and pull requests may stay without an answer; forks are welcome.
-> See [CONTRIBUTING.md](CONTRIBUTING.md).
+> **Finished, not maintained.** There is no support, and issues and pull requests are closed. You are free to copy
+> the project ("fork"), change it and share your version. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## The projects
 
@@ -30,7 +30,7 @@ None of them includes the game or its files.
 | ✅ Works | App for **64-bit phones**, without a computer. Tried on a POCO X7 Pro, a phone that refuses the original game |
 | ✅ Works | App for 32-bit phones, without a computer: tried on the LDPlayer 9 emulator only |
 | ✅ Works | App for a server on the computer: Xiaomi Mi 9T Pro (Android 11) and LDPlayer 9 ([settings that worked](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/status.md#ldplayer-settings-that-worked)) |
-| 🟡 Not tried | Other phones and emulators. Reports are welcome |
+| 🟡 Not tried | Other phones and emulators. |
 | ❌ Does not work | iPhone |
 | ❌ Not included | The game. You need your own copy of the Android app and [its game files](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/game-files.md) |
 
@@ -164,11 +164,15 @@ To make apps that play without a computer you also need the `parts` folder. Take
 The added library is included ready to use (`internal/redirect/redirect.bin`), with its source
 in `internal/redirect/src`. `build.sh` there makes it again after a change; only that needs a C compiler (clang).
 
-## Legal
+## Legal and copyright
 
-This project contains only code written by its contributors. It contains no part of the game. It only
-works on a copy of the game that the player already has, and it never shares the result. It is not
-affiliated with, endorsed by or connected to the game's publisher or rights holders.
+- **Unofficial fan project, with no commercial purpose.** It is not affiliated with, authorized, endorsed or sponsored by
+  the original game's developers, publisher or rights holders.
+- **The game is not here.** This repository has no part of it. The patcher works only on a copy that the player already has, on the player's own computer, and never sends it anywhere. The game, its characters, names, pictures, music and texts belong to their
+  respective owners. All trademarks belong to their owners and, where they appear, only say what the software works with.
+- **The license below covers only this project's own code.** It gives no rights over the game. Please do not share the
+  game, its files or an app that has the game inside, and follow the laws of your country.
+- **No warranty.** The software is provided as it is; you use it at your own risk.
 
 ## License
 
